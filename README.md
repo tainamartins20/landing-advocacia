@@ -14,19 +14,15 @@ O objetivo do projeto é apresentar os **serviços jurídicos** de forma moderna
 ## 📸 Screenshots
 
 <p>
-  <img width="800" alt="1" src="https://github.com/user-attachments/assets/00000000-aaaa-bbbb-cccc-111111111111" />
+  <img width="800" alt="ad1" src="https://github.com/user-attachments/assets/71bb074c-f021-43ac-9e6e-351c78f1e89a" />
 </p>
 
 <p>
-  <img width="800" alt="2" src="https://github.com/user-attachments/assets/00000000-aaaa-bbbb-cccc-222222222222" />
+  <img width="800" alt="ad2" src="https://github.com/user-attachments/assets/f79bc8e0-2ad9-4039-bf77-cba281b06691" />
 </p>
 
 <p>
-  <img width="800" alt="3" src="https://github.com/user-attachments/assets/00000000-aaaa-bbbb-cccc-333333333333" />
-</p>
-
-<p>
-  <img width="800" alt="4" src="https://github.com/user-attachments/assets/00000000-aaaa-bbbb-cccc-444444444444" />
+  <img width="800" alt="ad3" src="https://github.com/user-attachments/assets/75a64029-e514-4324-9874-f7f2957630c6" />
 </p>
 
 ---
@@ -54,9 +50,41 @@ O objetivo do projeto é apresentar os **serviços jurídicos** de forma moderna
 <li><strong>HTML5</strong> → Estrutura semântica e acessível</li>
 <li><strong>CSS3</strong> → Estilização moderna com Grid, Flexbox e animações</li>
 <li><strong>JavaScript</strong> → Interatividade, validação e integração com WhatsApp</li>
-<li><strong>Lucide Icons</strong> → Ícones leves e personalizáveis</li>
 </ul>
 
 ---
 
-## 📂 Estrutura de Pastas
+## 📂 Estrutura de Pastas\
+
+```bash
+landing-advocacia/
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── img/
+│       ├── img1.jpg
+│       ├── img2.jpg
+│       ├── favicon.png
+│       └── ...
+```
+
+## ⚙️ Como Executar o Projeto
+
+1. Faça o download ou clone o repositório:
+
+```bash
+git clone https://github.com/tainamartins20/landing-advocacia.git
+```
+
+2. Acesse a pasta do projeto:
+
+```bash
+cd landing-advocacia
+```
+
+3. Abra o arquivo index.html no navegador de sua preferência.
+
+Desenvolvido por Tainá Martins.
