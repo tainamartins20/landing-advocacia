@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Maria Borges - Advocacia</title>
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" onclick="scrollToSection('hero')">
+                    <i data-lucide="scale" style="color: var(--gold-primary);"></i>
+                    <span class="logo-text">Dra. Maria Borges</span>
+                </div>
+
+                <nav class="nav-menu" id="navMenu">
+                    <button onclick="scrollToSection('areas')" class="nav-link">Áreas de Atuação</button>
+                    <button onclick="scrollToSection('about')" class="nav-link">Sobre</button>
+                    <button onclick="scrollToSection('testimonials')" class="nav-link">Depoimentos</button>
+                    <button onclick="scrollToSection('contact')" class="nav-link">Contato</button>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" class="btn-header">
+                        Falar no WhatsApp
+                    </a>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" onclick="toggleMobileMenu()">
+                        <i data-lucide="menu" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text fade-in-up">
+                        
+                        <h1 class="hero-large mt-md">
+                            Defendendo seus direitos com ética, experiência e resultados.
+                        </h1>
+                        
+                        <p class="body-large mt-lg hero-subtitle">
+                            Assessoria jurídica personalizada para pessoas e empresas, com foco em soluções eficazes e atendimento humanizado.
+                        </p>
+                        
+                        <div class="hero-cta mt-xl">
+                            <a href="https://wa.me/5511987654321?text=Olá,%20gostaria%20de%20falar%20com%20a%20Dra.%20Maria%20Borges" target="_blank" rel="noopener noreferrer" class="btn-gold">
+                                <i data-lucide="message-circle"></i>
+                                Fale com uma Advogada Especialista
+                            </a>
+                        </div>
+                        
+                        <div class="hero-stats mt-xxl">
+                            <div class="stat-item">
+                                <div class="stat-number">8+</div>
+                                <div class="stat-label">Anos de Experiência</div>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <div class="stat-number">300+</div>
+                                <div class="stat-label">Casos Resolvidos</div>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <div class="stat-number">98%</div>
+                                <div class="stat-label">Satisfação</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image fade-in-up">
+                        <div class="image-frame">
+                            <img src="assets/img/img1.jpg" alt="Dra. Maria Borges - Advogada" class="lawyer-image">
+                            <div class="image-accent"></div>
+                        </div>
+                        
+                        <div class="credentials-badge">
+                            <h3 class="heading-3">Dra. Maria Borges</h3>
+                            <p class="body-small mt-xs">Advogada</p>
+                            <p class="body-small">Especialista em Direito Civil e Empresarial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Areas Section -->
+        <section id="areas" class="practice-areas-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="heading-1">Atuação Jurídica Especializada</h2>
+                    <p class="body-large mt-md" style="color: var(--text-secondary);">
+                        Conheça as principais áreas em que podemos ajudar você.
+                    </p>
+                </div>
+
+                <div class="areas-grid mt-xxl">
+                    <div class="area-card" style="animation-delay: 0s;">
+                        <div class="area-icon">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Direito de Família</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Divórcios, guarda de filhos, pensão alimentícia e partilha de bens com atendimento humanizado.
+                        </p>
+                    </div>
+
+                    <div class="area-card" style="animation-delay: 0.1s;">
+                        <div class="area-icon">
+                            <i data-lucide="briefcase"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Direito Trabalhista</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Reclamações trabalhistas, rescisões, horas extras e defesa dos direitos do trabalhador.
+                        </p>
+                    </div>
+
+                    <div class="area-card" style="animation-delay: 0.2s;">
+                        <div class="area-icon">
+                            <i data-lucide="scale"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Direito Empresarial</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Consultoria jurídica para empresas, contratos comerciais e resolução de conflitos empresariais.
+                        </p>
+                    </div>
+
+                    <div class="area-card" style="animation-delay: 0.3s;">
+                        <div class="area-icon">
+                            <i data-lucide="file-text"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Direito Civil</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Contratos, indenizações, responsabilidade civil e resolução de conflitos patrimoniais.
+                        </p>
+                    </div>
+
+                    <div class="area-card" style="animation-delay: 0.4s;">
+                        <div class="area-icon">
+                            <i data-lucide="shopping-cart"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Direito do Consumidor</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Defesa dos direitos do consumidor, cobranças indevidas e problemas com produtos e serviços.
+                        </p>
+                    </div>
+
+                    <div class="area-card" style="animation-delay: 0.5s;">
+                        <div class="area-icon">
+                            <i data-lucide="shield"></i>
+                        </div>
+                        <h3 class="heading-3 mt-md">Consultoria Preventiva</h3>
+                        <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                            Análise de contratos, orientações jurídicas e prevenção de litígios para sua segurança.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="cta-center mt-xxl text-center">
+                    <a href="https://wa.me/5511987654321?text=Olá,%20preciso%20de%20assessoria%20jurídica" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Fale com Nossa Equipe
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image-container fade-in-up">
+                        <div class="about-image-frame">
+                            <img src="assets/img/img2.jpg" alt="Escritório de Advocacia" class="about-image">
+                            <div class="about-accent"></div>
+                        </div>
+                    </div>
+
+                    <div class="about-text fade-in-up" style="animation-delay: 0.2s;">
+                        <h2 class="heading-1">Sobre a Profissional</h2>
+                        
+                        <p class="body-large mt-lg" style="color: var(--text-dark);">
+                            Com formação sólida e atuação há mais de 8 anos, a Dra. Maria Borges se dedica a oferecer um atendimento jurídico ético, humanizado e eficaz.
+                        </p>
+                        
+                        <p class="body-regular mt-md" style="color: var(--text-secondary);">
+                            Cada caso é tratado com seriedade, transparência e foco em resultados concretos. A experiência adquirida ao longo dos anos permite uma visão estratégica e assertiva na condução dos processos, sempre priorizando os melhores interesses do cliente.
+                        </p>
+
+                        <div class="credentials-list mt-xl">
+                            <div class="credential-item">
+                                <div class="credential-icon">
+                                    <i data-lucide="graduation-cap"></i>
+                                </div>
+                                <div class="credential-content">
+                                    <div class="heading-3">Formação Acadêmica</div>
+                                    <p class="body-regular mt-xs" style="color: var(--text-secondary);">
+                                        Bacharel em Direito - Universidade Presbiteriana Mackenzie
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="credential-item">
+                                <div class="credential-icon">
+                                    <i data-lucide="award"></i>
+                                </div>
+                                <div class="credential-content">
+                                    <div class="heading-3">Especialização</div>
+                                    <p class="body-regular mt-xs" style="color: var(--text-secondary);">
+                                        Direito Civil e Empresarial com foco em soluções estratégicas
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-xl">
+                            <a href="https://wa.me/5511987654321?text=Gostaria%20de%20conhecer%20mais%20sobre%20seu%20trabalho" target="_blank" rel="noopener noreferrer" class="btn-gold">
+                                Conheça Nosso Trabalho
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="heading-1">O que dizem nossos clientes</h2>
+                    <p class="body-large mt-md" style="color: var(--text-secondary);">
+                        Depoimentos reais de quem confiou em nosso trabalho.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid mt-xxl">
+                    <div class="testimonial-card" style="animation-delay: 0s;">
+                        <div class="quote-icon">
+                            <i data-lucide="quote"></i>
+                        </div>
+                        
+                        <div class="stars mt-md">
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        
+                        <p class="body-regular mt-md testimonial-text">
+                            Atendimento impecável e muita dedicação. Resolvi meu caso com rapidez e clareza. A Dra. Maria foi extremamente profissional e humana durante todo o processo.
+                        </p>
+                        
+                        <div class="testimonial-author mt-lg">
+                            <div class="author-name heading-3">Mariana L.</div>
+                            <div class="body-small mt-xs" style="color: var(--text-secondary);">
+                                Cliente - Direito de Família
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" style="animation-delay: 0.15s;">
+                        <div class="quote-icon">
+                            <i data-lucide="quote"></i>
+                        </div>
+                        
+                        <div class="stars mt-md">
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        
+                        <p class="body-regular mt-md testimonial-text">
+                            Profissionalismo excepcional! A assessoria jurídica prestada foi fundamental para o crescimento da minha empresa. Recomendo sem hesitação.
+                        </p>
+                        
+                        <div class="testimonial-author mt-lg">
+                            <div class="author-name heading-3">Roberto S.</div>
+                            <div class="body-small mt-xs" style="color: var(--text-secondary);">
+                                Cliente - Direito Empresarial
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" style="animation-delay: 0.3s;">
+                        <div class="quote-icon">
+                            <i data-lucide="quote"></i>
+                        </div>
+                        
+                        <div class="stars mt-md">
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        
+                        <p class="body-regular mt-md testimonial-text">
+                            Excelente advogada, sempre disponível para esclarecer dúvidas. Conquistei meus direitos graças ao trabalho dedicado e competente da Dra. Maria.
+                        </p>
+                        
+                        <div class="testimonial-author mt-lg">
+                            <div class="author-name heading-3">Ana Paula M.</div>
+                            <div class="body-small mt-xs" style="color: var(--text-secondary);">
+                                Cliente - Direito Trabalhista
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-header text-center">
+                    <h2 class="heading-1">Fale com uma Advogada Especialista</h2>
+                    <p class="body-large mt-md" style="color: var(--text-secondary);">
+                        Entre em contato e receba uma avaliação inicial do seu caso.
+                    </p>
+                </div>
+
+                <div class="contact-content mt-xxl">
+                    <div class="contact-info fade-in-up">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="message-circle"></i>
+                            </div>
+                            <h3 class="heading-3 mt-md">WhatsApp</h3>
+                            <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                                Atendimento rápido e personalizado
+                            </p>
+                            <a href="https://wa.me/5511987654321" target="_blank" rel="noopener noreferrer" class="btn-secondary mt-md">
+                                (11) 98765-4321
+                            </a>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <h3 class="heading-3 mt-md">E-mail</h3>
+                            <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                                Envie sua mensagem a qualquer momento
+                            </p>
+                            <a href="mailto:contato@mariaborges.adv.br" class="btn-secondary mt-md">
+                                contato@mariaborges.adv.br
+                            </a>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i data-lucide="calendar"></i>
+                            </div>
+                            <h3 class="heading-3 mt-md">Atendimento</h3>
+                            <p class="body-regular mt-sm" style="color: var(--text-secondary);">
+                                Segunda a Sexta: 9h - 18h
+                            </p>
+                            <p class="body-small mt-xs" style="color: var(--text-secondary);">
+                                Sábados: 9h - 13h (com agendamento)
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container fade-in-up" style="animation-delay: 0.2s;">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nome Completo</label>
+                                <input type="text" id="name" name="name" class="form-input" required placeholder="Seu nome completo">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">E-mail</label>
+                                    <input type="email" id="email" name="email" class="form-input" required placeholder="seu@email.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Telefone</label>
+                                    <input type="tel" id="phone" name="phone" class="form-input" required placeholder="(11) 99999-9999">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Assunto</label>
+                                <select id="subject" name="subject" class="form-input" required>
+                                    <option value="">Selecione o assunto</option>
+                                    <option value="Direito de Família">Direito de Família</option>
+                                    <option value="Direito Trabalhista">Direito Trabalhista</option>
+                                    <option value="Direito Empresarial">Direito Empresarial</option>
+                                    <option value="Direito Civil">Direito Civil</option>
+                                    <option value="Direito do Consumidor">Direito do Consumidor</option>
+                                    <option value="Consultoria Preventiva">Consultoria Preventiva</option>
+                                    <option value="Outro">Outro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensagem</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" required placeholder="Descreva brevemente sua situação..." rows="5"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-gold" style="width: 100%;">
+                                <i data-lucide="send"></i>
+                                Enviar Mensagem via WhatsApp
+                            </button>
+
+                            <p class="body-small mt-md text-center" style="color: var(--text-secondary);">
+                                Ao clicar em enviar, você será redirecionado para o WhatsApp com sua mensagem.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i data-lucide="scale"></i>
+                        <span class="footer-logo-text">Dra. Maria Borges</span>
+                    </div>
+                    <p class="body-regular mt-md" style="color: rgba(245, 242, 236, 0.8);">
+                        Assessoria jurídica personalizada com ética, experiência e resultados.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Navegação</h4>
+                    <nav class="footer-nav">
+                        <button onclick="scrollToSection('hero')" class="footer-link">Início</button>
+                        <button onclick="scrollToSection('areas')" class="footer-link">Áreas de Atuação</button>
+                        <button onclick="scrollToSection('about')" class="footer-link">Sobre</button>
+                        <button onclick="scrollToSection('testimonials')" class="footer-link">Depoimentos</button>
+                        <button onclick="scrollToSection('contact')" class="footer-link">Contato</button>
+                    </nav>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Áreas de Atuação</h4>
+                    <nav class="footer-nav">
+                        <span class="footer-link">Direito de Família</span>
+                        <span class="footer-link">Direito Trabalhista</span>
+                        <span class="footer-link">Direito Empresarial</span>
+                        <span class="footer-link">Direito Civil</span>
+                        <span class="footer-link">Direito do Consumidor</span>
+                    </nav>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-title">Contato</h4>
+                    <div class="footer-contact">
+                        <a href="tel:+5511987654321" class="footer-contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>(11) 98765-4321</span>
+                        </a>
+                        <a href="mailto:contato@mariaborges.adv.br" class="footer-contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>contato@mariaborges.adv.br</span>
+                        </a>
+                        <div class="footer-contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>São Paulo - SP</span>
+                        </div>
+                    </div>
+
+                    <div class="footer-social mt-lg">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="body-small" style="color: rgba(245, 242, 236, 0.6);">
+                    © 2025 Dra. Maria Borges. Todos os direitos reservados.
+                </p>
+                <p class="body-small" style="color: rgba(245, 242, 236, 0.6);">
+                    Advocacia Ética e Profissional
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
